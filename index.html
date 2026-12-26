@@ -818,12 +818,12 @@
           var n = parseInt(slider.value, 10);
           sliderVal.textContent = n + (n === 1 ? " video/mese" : " video/mese");
           var key, label;
-          if (n <= 10) { key = "base"; label = "Base"; }
-          else if (n <= 30) { key = "intermedio"; label = "Intermedio"; }
-          else { key = "volume"; label = "Volume"; }
+          if (n <= 10) { key = "base"; label = "SMALL"; }
+          else if (n <= 80) { key = "intermedio"; label = "MEDIUM"; }
+          else { key = "volume"; label = "CORPORATE"; }
           calcPlan.textContent = label;
-          calcNote.textContent = "Circa " + n + (n === 1 ? " credito" : " crediti") +
-            " al mese: un'analisi per ogni video, senza canoni fissi.";
+          calcNote.textContent = "Circa " + n + (n === 1 ? " report" : " report") +
+        " al mese: piano annuale agevolato o mensile flessibile.";
           planCards.forEach(function (card) {
             var match = card.getAttribute("data-plan") === key;
             card.classList.toggle("suggested", match);
